@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anasha — Content Creator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress" id="bar"></div>
+<div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="glow" id="glow" aria-hidden="true"></div>
+
+<nav class="nav">
+  <a href="#home">Home</a><a href="#about">About</a><a href="#clients">Clients</a><a href="#videos">Videos</a><a href="#photos">Photos</a><a href="#services">Services</a><a href="#results">Results</a><a href="#contact">Contact</a>
+</nav>
+
+<!-- 1. HERO -->
+<header id="home" class="hero">
+  <p class="hello">hey, I'm</p>
+  <h1>Anasha</h1>
+  <div class="portrait">
+    <img src="images/anasha.jpg" alt="Anasha" onerror="this.remove()">
+  </div>
+  <p class="tag">UGC Content Creator</p>
+  <div class="socials">
+    <a href="https://www.instagram.com/anasha.shakeel" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.linkedin.com/in/anasha-shakeel-b91a34319" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:anashashakeel587@gmail.com" class="solid">Email me</a>
+  </div>
+</header>
+
+<!-- 2. ABOUT -->
+<section id="about">
+  <h2>The <em>Anasha</em> stack</h2>
+  <div class="bento">
+    <div class="tile photo">
+      <img src="images/about.png" alt="" onerror="this.remove()"><span>add photo<br>images/about.png</span>
+    </div>
+    <div class="tile">
+      <h3>Skills</h3>
+      <div class="chips"><b>Product shoot</b><b>Voiceovers</b><b>UGC content</b><b>Editing</b><b>Scripting</b><b>Social media manager</b></div>
+    </div>
+    <div class="tile hot">
+      <h3>Niches</h3>
+      <div class="chips"><b>Unboxing</b><b>Talking head</b><b>Skincare</b><b>Perfume</b><b>Lifestyle</b><b>Jewellery</b><b>Home decor</b><b>Fashion</b><b>ASMR</b></div>
+    </div>
+    <!-- Certifications / Achievements tiles: add back when client sends them -->
+  </div>
+</section>
+
+<!-- 3. CLIENTS -->
+<section id="clients">
+  <h2>Brands I've <em>worked with</em></h2>
+  <!-- Edit brand names here -->
+  <div class="wall">
+    <span>Gems by Mahrukh</span><span>Pal by Palwasha</span><span>Zamehr Store</span><span>L’Oréal</span><span>Echo PR Global</span><span>House of Ajrak</span><span>Arthouse by zoha</span><span>Esero</span><span>TCT</span><span>Students Wings</span>
+  </div>
+</section>
+
+<!-- 4. PHOTOS (edit the PHOTOS list in script.js) -->
+<section id="videos">
+  <h2>Watch <em>my work</em></h2>
+  <div class="vgrid" id="vgrid"></div>
+</section>
+
+<section id="photos">
+  <h2>Behind <em>the lens</em></h2>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<!-- 6. SERVICES -->
+<section id="services">
+  <h2>Work <em>with me</em></h2>
+  <div class="services">
+    <article><h3>UGC videos</h3><p>Authentic, brand-ready clips for your ads and socials.</p></article>
+    <article><h3>Reels & TikToks</h3><p>Scripted, shot and edited, ready to post.</p></article>
+    <article><h3>Product photos</h3><p>Styled flat-lays and lifestyle shots.</p></article>
+    <article><h3>Brand collabs</h3><p>Sponsored posts and stories on my channels.</p></article>
+    <article><h3>Unboxing & reviews</h3><p>Honest first-look videos your audience trusts.</p></article>
+    <article><h3>Content packs</h3><p>A monthly bundle of reels, photos and stories.</p></article>
+  </div>
+</section>
+
+<!-- 7. RESULTS -->
+<section id="results">
+  <h2>The <em>results</em></h2>
+  <!-- change data-n to real numbers -->
+  <div class="stats">
+    <div><strong data-n="161365" data-s="+">161K+</strong><span>total views</span></div>
+    <div><strong data-n="15" data-s="+">15+</strong><span>brands worked with</span></div>
+    <div><strong data-n="5" data-s="%">5%</strong><span>avg. engagement</span></div>
+    <div><strong data-n="50" data-s="+">50+</strong><span>videos delivered</span></div>
+  </div>
+  <h3 class="sub">Instagram <em>glow-ups</em></h3>
+  <div class="bas" id="bas"></div>
+  <h3 class="sub">Kind <em>words</em></h3>
+  <div class="reviews" id="reviews"></div>
+</section>
+
+<footer id="contact">
+  <h2>Let's make <em>something good</em></h2>
+  <p class="cnote">Want to work with me? Reach out on any of these: Email, Instagram, LinkedIn or WhatsApp. I'm available on all of them. ✨</p>
+  <div class="socials">
+    <a href="mailto:anashashakeel587@gmail.com" class="solid">anashashakeel587@gmail.com</a>
+    <a href="https://www.instagram.com/anasha.shakeel" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.linkedin.com/in/anasha-shakeel-b91a34319" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://wa.me/923332899779" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+  <small>© 2026 Anasha</small>
+</footer>
+
+<div class="lightbox" id="lb"><button class="lbx" aria-label="Close">✕</button><img alt=""><video controls playsinline></video></div>
+<script src="script.js"></script>
+</body>
+</html>
